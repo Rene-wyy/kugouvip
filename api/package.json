@@ -54,5 +54,7 @@
     "pako": "^2.1.0",
     "qrcode": "^1.5.3",
     "safe-decode-uri-component": "^1.2.1"
+    "crypto-js": "^4.2.0",
+    "node-forge": "^1.4.4",
   }
 }
